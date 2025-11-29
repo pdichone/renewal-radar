@@ -1,0 +1,4123 @@
+[
+  {
+    "serviceAreaId": "IDS001",
+    "issuerId": "26002",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16035",
+        "name": "Clearwater"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16057",
+        "name": "Latah"
+      },
+      {
+        "fips": "16021",
+        "name": "Boundary"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16017",
+        "name": "Bonner"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16069",
+        "name": "Nez Perce"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16061",
+        "name": "Lewis"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16079",
+        "name": "Shoshone"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16017",
+        "name": "Bonner"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS002",
+    "issuerId": "26002",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS003",
+    "issuerId": "26002",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16061",
+        "name": "Lewis"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16079",
+        "name": "Shoshone"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16057",
+        "name": "Latah"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16035",
+        "name": "Clearwater"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16017",
+        "name": "Bonner"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16035",
+        "name": "Clearwater"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16057",
+        "name": "Latah"
+      },
+      {
+        "fips": "16079",
+        "name": "Shoshone"
+      },
+      {
+        "fips": "16017",
+        "name": "Bonner"
+      },
+      {
+        "fips": "16021",
+        "name": "Boundary"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16021",
+        "name": "Boundary"
+      },
+      {
+        "fips": "16069",
+        "name": "Nez Perce"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16061",
+        "name": "Lewis"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16069",
+        "name": "Nez Perce"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS004",
+    "issuerId": "26002",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS005",
+    "issuerId": "26002",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16033",
+        "name": "Clark"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16059",
+        "name": "Lemhi"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS006",
+    "issuerId": "26002",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16017",
+        "name": "Bonner"
+      },
+      {
+        "fips": "16021",
+        "name": "Boundary"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16035",
+        "name": "Clearwater"
+      },
+      {
+        "fips": "16069",
+        "name": "Nez Perce"
+      },
+      {
+        "fips": "16061",
+        "name": "Lewis"
+      },
+      {
+        "fips": "16057",
+        "name": "Latah"
+      },
+      {
+        "fips": "16069",
+        "name": "Nez Perce"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16017",
+        "name": "Bonner"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16079",
+        "name": "Shoshone"
+      },
+      {
+        "fips": "16079",
+        "name": "Shoshone"
+      },
+      {
+        "fips": "16057",
+        "name": "Latah"
+      },
+      {
+        "fips": "16021",
+        "name": "Boundary"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16035",
+        "name": "Clearwater"
+      },
+      {
+        "fips": "16061",
+        "name": "Lewis"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS007",
+    "issuerId": "26002",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16071",
+        "name": "Oneida"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16007",
+        "name": "Bear Lake"
+      },
+      {
+        "fips": "16041",
+        "name": "Franklin"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS008",
+    "issuerId": "26002",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16081",
+        "name": "Teton"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16077",
+        "name": "Power"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16029",
+        "name": "Caribou"
+      },
+      {
+        "fips": "16019",
+        "name": "Bonneville"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16043",
+        "name": "Fremont"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16065",
+        "name": "Madison"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16051",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16005",
+        "name": "Bannock"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      },
+      {
+        "fips": "16011",
+        "name": "Bingham"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS009",
+    "issuerId": "61589",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS010",
+    "issuerId": "61589",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS011",
+    "issuerId": "61589",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS012",
+    "issuerId": "61589",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS013",
+    "issuerId": "61589",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16079",
+        "name": "Shoshone"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16079",
+        "name": "Shoshone"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS014",
+    "issuerId": "61589",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS015",
+    "issuerId": "61589",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16057",
+        "name": "Latah"
+      },
+      {
+        "fips": "16057",
+        "name": "Latah"
+      },
+      {
+        "fips": "16035",
+        "name": "Clearwater"
+      },
+      {
+        "fips": "16035",
+        "name": "Clearwater"
+      },
+      {
+        "fips": "16069",
+        "name": "Nez Perce"
+      },
+      {
+        "fips": "16069",
+        "name": "Nez Perce"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16061",
+        "name": "Lewis"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16061",
+        "name": "Lewis"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS016",
+    "issuerId": "61589",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16061",
+        "name": "Lewis"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16061",
+        "name": "Lewis"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16057",
+        "name": "Latah"
+      },
+      {
+        "fips": "16035",
+        "name": "Clearwater"
+      },
+      {
+        "fips": "16069",
+        "name": "Nez Perce"
+      },
+      {
+        "fips": "16057",
+        "name": "Latah"
+      },
+      {
+        "fips": "16035",
+        "name": "Clearwater"
+      },
+      {
+        "fips": "16069",
+        "name": "Nez Perce"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS017",
+    "issuerId": "61589",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16021",
+        "name": "Boundary"
+      },
+      {
+        "fips": "16021",
+        "name": "Boundary"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      },
+      {
+        "fips": "16079",
+        "name": "Shoshone"
+      },
+      {
+        "fips": "16079",
+        "name": "Shoshone"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16017",
+        "name": "Bonner"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16017",
+        "name": "Bonner"
+      },
+      {
+        "fips": "16055",
+        "name": "Kootenai"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS018",
+    "issuerId": "61589",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16021",
+        "name": "Boundary"
+      },
+      {
+        "fips": "16017",
+        "name": "Bonner"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16079",
+        "name": "Shoshone"
+      },
+      {
+        "fips": "16009",
+        "name": "Benewah"
+      },
+      {
+        "fips": "16017",
+        "name": "Bonner"
+      },
+      {
+        "fips": "16079",
+        "name": "Shoshone"
+      },
+      {
+        "fips": "16021",
+        "name": "Boundary"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "IDS019",
+    "issuerId": "61589",
+    "state": "ID",
+    "counties": [
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16039",
+        "name": "Elmore"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16025",
+        "name": "Camas"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      },
+      {
+        "fips": "16073",
+        "name": "Owyhee"
+      },
+      {
+        "fips": "16027",
+        "name": "Canyon"
+      },
+      {
+        "fips": "16023",
+        "name": "Butte"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16045",
+        "name": "Gem"
+      },
+      {
+        "fips": "16047",
+        "name": "Gooding"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16003",
+        "name": "Adams"
+      },
+      {
+        "fips": "16053",
+        "name": "Jerome"
+      },
+      {
+        "fips": "16037",
+        "name": "Custer"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16085",
+        "name": "Valley"
+      },
+      {
+        "fips": "16013",
+        "name": "Blaine"
+      },
+      {
+        "fips": "16067",
+        "name": "Minidoka"
+      },
+      {
+        "fips": "16075",
+        "name": "Payette"
+      },
+      {
+        "fips": "16015",
+        "name": "Boise"
+      },
+      {
+        "fips": "16031",
+        "name": "Cassia"
+      },
+      {
+        "fips": "16063",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16049",
+        "name": "Idaho"
+      },
+      {
+        "fips": "16083",
+        "name": "Twin Falls"
+      },
+      {
+        "fips": "16001",
+        "name": "Ada"
+      },
+      {
+        "fips": "16087",
+        "name": "Washington"
+      }
+    ]
+  }
+]

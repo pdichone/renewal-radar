@@ -1,0 +1,1660 @@
+[
+  {
+    "serviceAreaId": "WAS001",
+    "issuerId": "18581",
+    "state": "WA",
+    "counties": [
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53025",
+        "name": "Grant"
+      },
+      {
+        "fips": "53065",
+        "name": "Stevens"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53075",
+        "name": "Whitman"
+      },
+      {
+        "fips": "53009",
+        "name": "Clallam"
+      },
+      {
+        "fips": "53001",
+        "name": "Adams"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53013",
+        "name": "Columbia"
+      },
+      {
+        "fips": "53047",
+        "name": "Okanogan"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53003",
+        "name": "Asotin"
+      },
+      {
+        "fips": "53045",
+        "name": "Mason"
+      },
+      {
+        "fips": "53037",
+        "name": "Kittitas"
+      },
+      {
+        "fips": "53031",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "53021",
+        "name": "Franklin"
+      },
+      {
+        "fips": "53019",
+        "name": "Ferry"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53017",
+        "name": "Douglas"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53007",
+        "name": "Chelan"
+      },
+      {
+        "fips": "53043",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "53011",
+        "name": "Clark"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53047",
+        "name": "Okanogan"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53019",
+        "name": "Ferry"
+      },
+      {
+        "fips": "53065",
+        "name": "Stevens"
+      },
+      {
+        "fips": "53023",
+        "name": "Garfield"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53051",
+        "name": "Pend Oreille"
+      },
+      {
+        "fips": "53043",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53075",
+        "name": "Whitman"
+      },
+      {
+        "fips": "53039",
+        "name": "Klickitat"
+      },
+      {
+        "fips": "53069",
+        "name": "Wahkiakum"
+      },
+      {
+        "fips": "53007",
+        "name": "Chelan"
+      },
+      {
+        "fips": "53017",
+        "name": "Douglas"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53029",
+        "name": "Island"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53073",
+        "name": "Whatcom"
+      },
+      {
+        "fips": "53055",
+        "name": "San Juan"
+      },
+      {
+        "fips": "53001",
+        "name": "Adams"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53059",
+        "name": "Skamania"
+      },
+      {
+        "fips": "53003",
+        "name": "Asotin"
+      },
+      {
+        "fips": "53057",
+        "name": "Skagit"
+      },
+      {
+        "fips": "53013",
+        "name": "Columbia"
+      },
+      {
+        "fips": "53011",
+        "name": "Clark"
+      },
+      {
+        "fips": "53037",
+        "name": "Kittitas"
+      },
+      {
+        "fips": "53025",
+        "name": "Grant"
+      },
+      {
+        "fips": "53069",
+        "name": "Wahkiakum"
+      },
+      {
+        "fips": "53023",
+        "name": "Garfield"
+      },
+      {
+        "fips": "53049",
+        "name": "Pacific"
+      },
+      {
+        "fips": "53027",
+        "name": "Grays Harbor"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53047",
+        "name": "Okanogan"
+      },
+      {
+        "fips": "53043",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "53055",
+        "name": "San Juan"
+      },
+      {
+        "fips": "53017",
+        "name": "Douglas"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53001",
+        "name": "Adams"
+      },
+      {
+        "fips": "53057",
+        "name": "Skagit"
+      },
+      {
+        "fips": "53029",
+        "name": "Island"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53065",
+        "name": "Stevens"
+      },
+      {
+        "fips": "53009",
+        "name": "Clallam"
+      },
+      {
+        "fips": "53075",
+        "name": "Whitman"
+      },
+      {
+        "fips": "53059",
+        "name": "Skamania"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53003",
+        "name": "Asotin"
+      },
+      {
+        "fips": "53021",
+        "name": "Franklin"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53025",
+        "name": "Grant"
+      },
+      {
+        "fips": "53037",
+        "name": "Kittitas"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53073",
+        "name": "Whatcom"
+      },
+      {
+        "fips": "53007",
+        "name": "Chelan"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53039",
+        "name": "Klickitat"
+      },
+      {
+        "fips": "53045",
+        "name": "Mason"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53019",
+        "name": "Ferry"
+      },
+      {
+        "fips": "53051",
+        "name": "Pend Oreille"
+      },
+      {
+        "fips": "53031",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "53013",
+        "name": "Columbia"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53013",
+        "name": "Columbia"
+      },
+      {
+        "fips": "53011",
+        "name": "Clark"
+      },
+      {
+        "fips": "53057",
+        "name": "Skagit"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53021",
+        "name": "Franklin"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53039",
+        "name": "Klickitat"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53021",
+        "name": "Franklin"
+      },
+      {
+        "fips": "53023",
+        "name": "Garfield"
+      },
+      {
+        "fips": "53075",
+        "name": "Whitman"
+      },
+      {
+        "fips": "53037",
+        "name": "Kittitas"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53001",
+        "name": "Adams"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53049",
+        "name": "Pacific"
+      },
+      {
+        "fips": "53027",
+        "name": "Grays Harbor"
+      },
+      {
+        "fips": "53059",
+        "name": "Skamania"
+      },
+      {
+        "fips": "53057",
+        "name": "Skagit"
+      },
+      {
+        "fips": "53011",
+        "name": "Clark"
+      },
+      {
+        "fips": "53045",
+        "name": "Mason"
+      },
+      {
+        "fips": "53065",
+        "name": "Stevens"
+      },
+      {
+        "fips": "53047",
+        "name": "Okanogan"
+      },
+      {
+        "fips": "53019",
+        "name": "Ferry"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53051",
+        "name": "Pend Oreille"
+      },
+      {
+        "fips": "53031",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "53007",
+        "name": "Chelan"
+      },
+      {
+        "fips": "53069",
+        "name": "Wahkiakum"
+      },
+      {
+        "fips": "53039",
+        "name": "Klickitat"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53025",
+        "name": "Grant"
+      },
+      {
+        "fips": "53073",
+        "name": "Whatcom"
+      },
+      {
+        "fips": "53029",
+        "name": "Island"
+      },
+      {
+        "fips": "53055",
+        "name": "San Juan"
+      },
+      {
+        "fips": "53043",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53003",
+        "name": "Asotin"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53013",
+        "name": "Columbia"
+      },
+      {
+        "fips": "53017",
+        "name": "Douglas"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53009",
+        "name": "Clallam"
+      },
+      {
+        "fips": "53011",
+        "name": "Clark"
+      },
+      {
+        "fips": "53029",
+        "name": "Island"
+      },
+      {
+        "fips": "53075",
+        "name": "Whitman"
+      },
+      {
+        "fips": "53013",
+        "name": "Columbia"
+      },
+      {
+        "fips": "53073",
+        "name": "Whatcom"
+      },
+      {
+        "fips": "53057",
+        "name": "Skagit"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53045",
+        "name": "Mason"
+      },
+      {
+        "fips": "53021",
+        "name": "Franklin"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53039",
+        "name": "Klickitat"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53021",
+        "name": "Franklin"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53051",
+        "name": "Pend Oreille"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53065",
+        "name": "Stevens"
+      },
+      {
+        "fips": "53019",
+        "name": "Ferry"
+      },
+      {
+        "fips": "53059",
+        "name": "Skamania"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53011",
+        "name": "Clark"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53045",
+        "name": "Mason"
+      },
+      {
+        "fips": "53043",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "53039",
+        "name": "Klickitat"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53057",
+        "name": "Skagit"
+      },
+      {
+        "fips": "53045",
+        "name": "Mason"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53013",
+        "name": "Columbia"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53073",
+        "name": "Whatcom"
+      },
+      {
+        "fips": "53055",
+        "name": "San Juan"
+      },
+      {
+        "fips": "53059",
+        "name": "Skamania"
+      },
+      {
+        "fips": "53009",
+        "name": "Clallam"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53027",
+        "name": "Grays Harbor"
+      },
+      {
+        "fips": "53069",
+        "name": "Wahkiakum"
+      },
+      {
+        "fips": "53029",
+        "name": "Island"
+      },
+      {
+        "fips": "53049",
+        "name": "Pacific"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53031",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "WAS002",
+    "issuerId": "23371",
+    "state": "WA",
+    "counties": [
+      {
+        "fips": "53011",
+        "name": "Clark"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53037",
+        "name": "Kittitas"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53023",
+        "name": "Garfield"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53047",
+        "name": "Okanogan"
+      },
+      {
+        "fips": "53013",
+        "name": "Columbia"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53043",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "53003",
+        "name": "Asotin"
+      },
+      {
+        "fips": "53065",
+        "name": "Stevens"
+      },
+      {
+        "fips": "53025",
+        "name": "Grant"
+      },
+      {
+        "fips": "53075",
+        "name": "Whitman"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53051",
+        "name": "Pend Oreille"
+      },
+      {
+        "fips": "53029",
+        "name": "Island"
+      },
+      {
+        "fips": "53031",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "53007",
+        "name": "Chelan"
+      },
+      {
+        "fips": "53013",
+        "name": "Columbia"
+      },
+      {
+        "fips": "53073",
+        "name": "Whatcom"
+      },
+      {
+        "fips": "53023",
+        "name": "Garfield"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53003",
+        "name": "Asotin"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53021",
+        "name": "Franklin"
+      },
+      {
+        "fips": "53075",
+        "name": "Whitman"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53045",
+        "name": "Mason"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53039",
+        "name": "Klickitat"
+      },
+      {
+        "fips": "53017",
+        "name": "Douglas"
+      },
+      {
+        "fips": "53043",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "53055",
+        "name": "San Juan"
+      },
+      {
+        "fips": "53019",
+        "name": "Ferry"
+      },
+      {
+        "fips": "53037",
+        "name": "Kittitas"
+      },
+      {
+        "fips": "53047",
+        "name": "Okanogan"
+      },
+      {
+        "fips": "53027",
+        "name": "Grays Harbor"
+      },
+      {
+        "fips": "53065",
+        "name": "Stevens"
+      },
+      {
+        "fips": "53025",
+        "name": "Grant"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53009",
+        "name": "Clallam"
+      },
+      {
+        "fips": "53001",
+        "name": "Adams"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53049",
+        "name": "Pacific"
+      },
+      {
+        "fips": "53069",
+        "name": "Wahkiakum"
+      },
+      {
+        "fips": "53059",
+        "name": "Skamania"
+      },
+      {
+        "fips": "53057",
+        "name": "Skagit"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53027",
+        "name": "Grays Harbor"
+      },
+      {
+        "fips": "53049",
+        "name": "Pacific"
+      },
+      {
+        "fips": "53003",
+        "name": "Asotin"
+      },
+      {
+        "fips": "53021",
+        "name": "Franklin"
+      },
+      {
+        "fips": "53009",
+        "name": "Clallam"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53065",
+        "name": "Stevens"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53029",
+        "name": "Island"
+      },
+      {
+        "fips": "53039",
+        "name": "Klickitat"
+      },
+      {
+        "fips": "53047",
+        "name": "Okanogan"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53059",
+        "name": "Skamania"
+      },
+      {
+        "fips": "53069",
+        "name": "Wahkiakum"
+      },
+      {
+        "fips": "53023",
+        "name": "Garfield"
+      },
+      {
+        "fips": "53031",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "53001",
+        "name": "Adams"
+      },
+      {
+        "fips": "53011",
+        "name": "Clark"
+      },
+      {
+        "fips": "53057",
+        "name": "Skagit"
+      },
+      {
+        "fips": "53029",
+        "name": "Island"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53013",
+        "name": "Columbia"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53045",
+        "name": "Mason"
+      },
+      {
+        "fips": "53073",
+        "name": "Whatcom"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53021",
+        "name": "Franklin"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53075",
+        "name": "Whitman"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53055",
+        "name": "San Juan"
+      },
+      {
+        "fips": "53069",
+        "name": "Wahkiakum"
+      },
+      {
+        "fips": "53073",
+        "name": "Whatcom"
+      },
+      {
+        "fips": "53045",
+        "name": "Mason"
+      },
+      {
+        "fips": "53039",
+        "name": "Klickitat"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53013",
+        "name": "Columbia"
+      },
+      {
+        "fips": "53031",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "53009",
+        "name": "Clallam"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53057",
+        "name": "Skagit"
+      },
+      {
+        "fips": "53059",
+        "name": "Skamania"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53027",
+        "name": "Grays Harbor"
+      },
+      {
+        "fips": "53029",
+        "name": "Island"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53049",
+        "name": "Pacific"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "WAS003",
+    "issuerId": "23371",
+    "state": "WA",
+    "counties": [
+      {
+        "fips": "53057",
+        "name": "Skagit"
+      },
+      {
+        "fips": "53043",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "53027",
+        "name": "Grays Harbor"
+      },
+      {
+        "fips": "53051",
+        "name": "Pend Oreille"
+      },
+      {
+        "fips": "53001",
+        "name": "Adams"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53045",
+        "name": "Mason"
+      },
+      {
+        "fips": "53007",
+        "name": "Chelan"
+      },
+      {
+        "fips": "53029",
+        "name": "Island"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53037",
+        "name": "Kittitas"
+      },
+      {
+        "fips": "53017",
+        "name": "Douglas"
+      },
+      {
+        "fips": "53073",
+        "name": "Whatcom"
+      },
+      {
+        "fips": "53049",
+        "name": "Pacific"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53025",
+        "name": "Grant"
+      },
+      {
+        "fips": "53075",
+        "name": "Whitman"
+      },
+      {
+        "fips": "53041",
+        "name": "Lewis"
+      },
+      {
+        "fips": "53065",
+        "name": "Stevens"
+      },
+      {
+        "fips": "53009",
+        "name": "Clallam"
+      },
+      {
+        "fips": "53003",
+        "name": "Asotin"
+      },
+      {
+        "fips": "53047",
+        "name": "Okanogan"
+      },
+      {
+        "fips": "53011",
+        "name": "Clark"
+      },
+      {
+        "fips": "53055",
+        "name": "San Juan"
+      },
+      {
+        "fips": "53031",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53039",
+        "name": "Klickitat"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53021",
+        "name": "Franklin"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53071",
+        "name": "Walla Walla"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53039",
+        "name": "Klickitat"
+      },
+      {
+        "fips": "53059",
+        "name": "Skamania"
+      },
+      {
+        "fips": "53005",
+        "name": "Benton"
+      },
+      {
+        "fips": "53073",
+        "name": "Whatcom"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53043",
+        "name": "Lincoln"
+      },
+      {
+        "fips": "53067",
+        "name": "Thurston"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53017",
+        "name": "Douglas"
+      },
+      {
+        "fips": "53051",
+        "name": "Pend Oreille"
+      },
+      {
+        "fips": "53055",
+        "name": "San Juan"
+      },
+      {
+        "fips": "53007",
+        "name": "Chelan"
+      },
+      {
+        "fips": "53019",
+        "name": "Ferry"
+      },
+      {
+        "fips": "53069",
+        "name": "Wahkiakum"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53011",
+        "name": "Clark"
+      },
+      {
+        "fips": "53029",
+        "name": "Island"
+      },
+      {
+        "fips": "53057",
+        "name": "Skagit"
+      },
+      {
+        "fips": "53001",
+        "name": "Adams"
+      },
+      {
+        "fips": "53027",
+        "name": "Grays Harbor"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53021",
+        "name": "Franklin"
+      },
+      {
+        "fips": "53049",
+        "name": "Pacific"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53063",
+        "name": "Spokane"
+      },
+      {
+        "fips": "53027",
+        "name": "Grays Harbor"
+      },
+      {
+        "fips": "53035",
+        "name": "Kitsap"
+      },
+      {
+        "fips": "53061",
+        "name": "Snohomish"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "WAS004",
+    "issuerId": "23371",
+    "state": "WA",
+    "counties": [
+      {
+        "fips": "53011",
+        "name": "Clark"
+      },
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "WAS005",
+    "issuerId": "23371",
+    "state": "WA",
+    "counties": [
+      {
+        "fips": "53015",
+        "name": "Cowlitz"
+      },
+      {
+        "fips": "53011",
+        "name": "Clark"
+      }
+    ]
+  },
+  {
+    "serviceAreaId": "WAS011",
+    "issuerId": "62650",
+    "state": "WA",
+    "counties": [
+      {
+        "fips": "53045",
+        "name": "Mason"
+      },
+      {
+        "fips": "53033",
+        "name": "King"
+      },
+      {
+        "fips": "53031",
+        "name": "Jefferson"
+      },
+      {
+        "fips": "53077",
+        "name": "Yakima"
+      },
+      {
+        "fips": "53001",
+        "name": "Adams"
+      },
+      {
+        "fips": "53075",
+        "name": "Whitman"
+      },
+      {
+        "fips": "53009",
+        "name": "Clallam"
+      },
+      {
+        "fips": "53053",
+        "name": "Pierce"
+      },
+      {
+        "fips": "53037",
+        "name": "Kittitas"
+      },
+      {
+        "fips": "53043",
+        "name": "Lincoln"
+      }
+    ]
+  }
+]

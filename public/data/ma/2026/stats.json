@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2025-11-29T02:27:54.394Z",
+  "year": 2026,
+  "states": [
+    "WA",
+    "ID",
+    "OR"
+  ],
+  "totalPlans": 271,
+  "byState": {
+    "ID": 58,
+    "OR": 105,
+    "WA": 108
+  },
+  "carriers": [
+    "ATRIO Health Plans",
+    "Aetna Medicare",
+    "AgeRight Advantage",
+    "AllCare Advantage",
+    "American Health Advantage of Utah",
+    "Blue Cross of Idaho",
+    "CareOregon Advantage",
+    "Community Health Plan of WA Medicare Advantage",
+    "Devoted Health",
+    "HealthSpring",
+    "Humana",
+    "Kaiser Permanente",
+    "Molina Healthcare of Utah & Idaho",
+    "Molina Healthcare of Washington, Inc.",
+    "PacificSource Medicare",
+    "Providence Medicare Advantage Plans",
+    "Regence BlueCross BlueShield of Oregon",
+    "Regence BlueShield",
+    "SCAN Health Plan",
+    "Saint Alphonsus Health Plan",
+    "Samaritan Advantage Health Plans",
+    "UnitedHealthcare",
+    "Wellcare",
+    "Wellpoint"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "lastUpdated": "2025-11-28T00:00:00Z",
+  "dataVersion": "1.0.0",
+  "aca": {
+    "states": ["WA", "ID"],
+    "years": [2025],
+    "hasCrosswalk": false,
+    "crosswalkYears": []
+  },
+  "ma": {
+    "states": ["WA", "ID", "OR"],
+    "years": [2026],
+    "hasCrosswalk": false,
+    "crosswalkYears": []
+  }
+}
