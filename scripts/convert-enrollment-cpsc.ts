@@ -15,6 +15,7 @@
 import * as fs from "fs";
 import * as path from "path";
 import { parse } from "csv-parse/sync";
+import { updateMetadataTimestamp } from "./utils/update-metadata";
 
 interface CPSCRecord {
   contractId: string;
@@ -268,6 +269,10 @@ async function main() {
       `  ${county.county}, ${county.state} (${county.fipsCode}): ${county.totalEnrollment.toLocaleString()} members, ${county.plans.length} plans`
     );
   }
+
+  // Update metadata.json with new timestamp
+  await updateMetadataTimestamp();
+  console.log("Data version updated - clients will need re-analysis.");
 }
 
 main().catch(console.error);

@@ -346,3 +346,63 @@ function normalizeCarrier(name: string): string {
 export function isAIEnabled(): boolean {
   return !!process.env.ANTHROPIC_API_KEY;
 }
+
+/**
+ * Generate a personalized recommendation summary for a client
+ * Used on-demand when broker clicks "Get Recommendations"
+ */
+export async function generateRecommendationSummary(
+  client: { name: string; planName: string; carrier: string; state: string; countyName?: string | null },
+  dangerType: string,
+  recommendations: Array<{ planName: string; carrier: string; premium: number | null; reason?: string }>,
+  crosswalkDestination?: { name: string; carrier: string; premium: number } | null
+): Promise<string> {
+  if (!isAIEnabled()) {
+    return "";
+  }
+
+  const topRecs = recommendations.slice(0, 3);
+  const recsText = topRecs
+    .map((r, i) => `${i + 1}. ${r.planName} (${r.carrier}) - $${r.premium || 0}/mo`)
+    .join("\n");
+
+  let crosswalkContext = "";
+  if (crosswalkDestination) {
+    crosswalkContext = `
+If no action is taken, ${client.name} will be auto-enrolled in: ${crosswalkDestination.name} (${crosswalkDestination.carrier}) at $${crosswalkDestination.premium}/mo.
+`;
+  }
+
+  const prompt = `You are a helpful assistant for Medicare insurance brokers. Generate a brief, personalized summary (2-3 sentences) for a broker about to call their client.
+
+Client: ${client.name}
+Location: ${client.countyName || "Unknown"}, ${client.state}
+Current Plan: ${client.planName} (${client.carrier})
+Issue: ${dangerType.replace(/_/g, " ")}
+${crosswalkContext}
+Top Replacement Options:
+${recsText}
+
+Write a conversational summary the broker can use when calling the client. Focus on:
+1. What happened to their plan
+2. The best recommended action
+3. Key talking point
+
+Keep it under 50 words. Be warm but professional.`;
+
+  try {
+    const response = await anthropic.messages.create({
+      model: MODEL,
+      max_tokens: 150,
+      messages: [{ role: "user", content: prompt }],
+    });
+
+    const content = response.content[0];
+    if (content.type !== "text") return "";
+
+    return content.text.trim();
+  } catch (error) {
+    console.error("AI summary generation error:", error);
+    return "";
+  }
+}

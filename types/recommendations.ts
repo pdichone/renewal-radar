@@ -84,6 +84,9 @@ export interface RecommendationResult {
   talkingPoints: string[];
   urgencyLevel: UrgencyLevel;
   daysUntilAepEnd: number;
+  // AI enhancement
+  aiSummary?: string;
+  aiEnabled?: boolean;
 }
 
 export interface RecommendationError {

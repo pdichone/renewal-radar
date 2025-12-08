@@ -20,6 +20,7 @@
 
 import * as fs from "fs";
 import * as path from "path";
+import { updateMetadataTimestamp, markMACrosswalkAvailable } from "./utils/update-metadata";
 
 interface CrosswalkEntry {
   previousContractId: string;
@@ -187,6 +188,11 @@ async function main() {
   const lookupPath = path.join(output, "2025-2026-crosswalk-lookup.json");
   fs.writeFileSync(lookupPath, JSON.stringify(lookupMap, null, 2));
   console.log(`Wrote lookup map to: ${lookupPath}`);
+
+  // Update metadata.json with new timestamp and crosswalk info
+  await markMACrosswalkAvailable([2025, 2026]);
+  await updateMetadataTimestamp();
+  console.log("Data version updated - clients will need re-analysis.");
 }
 
 main().catch(console.error);

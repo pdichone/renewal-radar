@@ -455,7 +455,16 @@ export async function findReplacementPlans(
       })
       .sort((a, b) => b.matchScore - a.matchScore);
 
-    recommendations = scoredPlans.slice(0, 3);
+    // Deduplicate by plan name + carrier (same plan can appear multiple times in data)
+    const seen = new Set<string>();
+    const uniquePlans = scoredPlans.filter((plan) => {
+      const key = `${plan.planName.toLowerCase()}|${plan.carrier.toLowerCase()}`;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+
+    recommendations = uniquePlans.slice(0, 3);
   } else {
     // Load ACA plans
     const acaPlans = await loadAcaPlans(state, 2025); // ACA data is 2025
@@ -499,7 +508,16 @@ export async function findReplacementPlans(
       })
       .sort((a, b) => b.matchScore - a.matchScore);
 
-    recommendations = scoredPlans.slice(0, 3);
+    // Deduplicate by plan name + carrier (same plan can appear multiple times in data)
+    const seenAca = new Set<string>();
+    const uniqueAcaPlans = scoredPlans.filter((plan) => {
+      const key = `${plan.planName.toLowerCase()}|${plan.carrier.toLowerCase()}`;
+      if (seenAca.has(key)) return false;
+      seenAca.add(key);
+      return true;
+    });
+
+    recommendations = uniqueAcaPlans.slice(0, 3);
   }
 
   // Calculate urgency and AEP info

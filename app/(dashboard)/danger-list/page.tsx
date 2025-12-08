@@ -197,7 +197,7 @@ export default function DangerListPage() {
     try {
       const response = await fetch("/api/danger/analyze", { method: "POST" });
       const data = await response.json();
-      toast.success(data.message);
+      toast.success(`Re-analyzed ${data.analyzed} clients. Found ${data.flagsCreated} risks.`);
       fetchData();
     } catch (error) {
       toast.error("Failed to run analysis");
@@ -227,17 +227,26 @@ export default function DangerListPage() {
     }
   };
 
-  const fetchRecommendations = async (clientId: string) => {
+  const fetchRecommendations = async (clientId: string, enhance = false) => {
     setLoadingRecommendations(true);
-    setRecommendations(null);
+    if (!enhance) setRecommendations(null);
     try {
-      const response = await fetch(`/api/recommendations?clientId=${clientId}`);
+      const url = enhance
+        ? `/api/recommendations?clientId=${clientId}&enhance=true`
+        : `/api/recommendations?clientId=${clientId}`;
+      const response = await fetch(url);
       if (response.ok) {
         const data = await response.json();
         setRecommendations(data);
+        if (enhance && data.aiSummary) {
+          toast.success("Recommendations enhanced with AI insights");
+        }
       }
     } catch (error) {
       console.error("Error fetching recommendations:", error);
+      if (enhance) {
+        toast.error("Failed to enhance recommendations");
+      }
     } finally {
       setLoadingRecommendations(false);
     }
@@ -498,7 +507,7 @@ export default function DangerListPage() {
 
   if (loading) {
     return (
-      <div className="flex h-full items-center justify-center">
+      <div className="flex h-full items-center justify-center min-h-[50vh]">
         <RefreshCw className="h-8 w-8 animate-spin text-slate-400" />
       </div>
     );
@@ -510,20 +519,28 @@ export default function DangerListPage() {
   const mediumCount = summary?.byPriority?.medium || 0;
 
   return (
-    <div className="space-y-6">
-      <div className="flex items-center justify-between">
+    <div className="space-y-4 sm:space-y-6">
+      {/* Header - stacks on mobile */}
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="text-3xl font-bold text-slate-900">Danger List</h1>
-          <p className="text-slate-600">
+          <h1 className="text-2xl sm:text-3xl font-bold text-slate-900">Danger List</h1>
+          <p className="text-sm sm:text-base text-slate-600">
             {summary?.clientsAtRisk || 0} clients at risk out of {summary?.totalClients || 0} total
           </p>
         </div>
-        <div className="flex gap-3">
-          <Button variant="outline" onClick={runAnalysis} disabled={analyzing}>
+        <div className="flex flex-col sm:flex-row gap-2 sm:gap-3">
+          <Button
+            variant="outline"
+            size="sm"
+            onClick={runAnalysis}
+            disabled={analyzing}
+            title="Re-run analysis on all clients"
+            className="w-full sm:w-auto"
+          >
             <RefreshCw className={`mr-2 h-4 w-4 ${analyzing ? "animate-spin" : ""}`} />
-            {analyzing ? "Analyzing..." : "Re-analyze"}
+            {analyzing ? "Re-analyzing..." : "Re-analyze All"}
           </Button>
-          <Button onClick={generatePdf} disabled={generatingPdf || flags.length === 0}>
+          <Button size="sm" onClick={generatePdf} disabled={generatingPdf || flags.length === 0} className="w-full sm:w-auto">
             <FileText className="mr-2 h-4 w-4" />
             {generatingPdf ? "Generating..." : "Export PDF"}
           </Button>
@@ -531,55 +548,58 @@ export default function DangerListPage() {
       </div>
 
       {/* Priority Summary Cards */}
-      <div className="grid gap-4 md:grid-cols-3">
+      <div className="grid gap-3 sm:gap-4 grid-cols-3">
         <Card className={urgentCount > 0 ? "border-red-300 bg-red-50" : ""}>
-          <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-medium text-slate-600">
-              URGENT - Call First
+          <CardHeader className="pb-1 sm:pb-2 p-3 sm:p-6">
+            <CardTitle className="text-xs sm:text-sm font-medium text-slate-600">
+              <span className="hidden sm:inline">URGENT - Call First</span>
+              <span className="sm:hidden">URGENT</span>
             </CardTitle>
           </CardHeader>
-          <CardContent>
-            <p className={`text-3xl font-bold ${urgentCount > 0 ? "text-red-600" : "text-slate-400"}`}>
+          <CardContent className="p-3 sm:p-6 pt-0">
+            <p className={`text-xl sm:text-3xl font-bold ${urgentCount > 0 ? "text-red-600" : "text-slate-400"}`}>
               {urgentCount}
             </p>
-            <p className="text-xs text-slate-500">Terminated plans - orphaned clients</p>
+            <p className="text-xs text-slate-500 hidden sm:block">Terminated plans - orphaned clients</p>
           </CardContent>
         </Card>
 
         <Card className={highCount > 0 ? "border-orange-300 bg-orange-50" : ""}>
-          <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-medium text-slate-600">
-              HIGH - Call Second
+          <CardHeader className="pb-1 sm:pb-2 p-3 sm:p-6">
+            <CardTitle className="text-xs sm:text-sm font-medium text-slate-600">
+              <span className="hidden sm:inline">HIGH - Call Second</span>
+              <span className="sm:hidden">HIGH</span>
             </CardTitle>
           </CardHeader>
-          <CardContent>
-            <p className={`text-3xl font-bold ${highCount > 0 ? "text-orange-600" : "text-slate-400"}`}>
+          <CardContent className="p-3 sm:p-6 pt-0">
+            <p className={`text-xl sm:text-3xl font-bold ${highCount > 0 ? "text-orange-600" : "text-slate-400"}`}>
               {highCount}
             </p>
-            <p className="text-xs text-slate-500">Auto-enrolled - may need better option</p>
+            <p className="text-xs text-slate-500 hidden sm:block">Auto-enrolled - may need better option</p>
           </CardContent>
         </Card>
 
         <Card className={mediumCount > 0 ? "border-yellow-300 bg-yellow-50" : ""}>
-          <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-medium text-slate-600">
-              MEDIUM - Call Third
+          <CardHeader className="pb-1 sm:pb-2 p-3 sm:p-6">
+            <CardTitle className="text-xs sm:text-sm font-medium text-slate-600">
+              <span className="hidden sm:inline">MEDIUM - Call Third</span>
+              <span className="sm:hidden">MEDIUM</span>
             </CardTitle>
           </CardHeader>
-          <CardContent>
-            <p className={`text-3xl font-bold ${mediumCount > 0 ? "text-yellow-600" : "text-slate-400"}`}>
+          <CardContent className="p-3 sm:p-6 pt-0">
+            <p className={`text-xl sm:text-3xl font-bold ${mediumCount > 0 ? "text-yellow-600" : "text-slate-400"}`}>
               {mediumCount}
             </p>
-            <p className="text-xs text-slate-500">Premium hikes & service area changes</p>
+            <p className="text-xs text-slate-500 hidden sm:block">Premium hikes & service area changes</p>
           </CardContent>
         </Card>
       </div>
 
-      {/* Filters */}
+      {/* Filters - responsive grid */}
       <Card>
-        <CardContent className="pt-6">
-          <div className="flex flex-wrap gap-4">
-            <div className="flex-1 min-w-[200px]">
+        <CardContent className="pt-4 sm:pt-6">
+          <div className="grid gap-3 grid-cols-2 sm:flex sm:flex-wrap sm:gap-4">
+            <div className="col-span-2 sm:flex-1 sm:min-w-[200px]">
               <div className="relative">
                 <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
                 <Input
@@ -591,34 +611,34 @@ export default function DangerListPage() {
               </div>
             </div>
             <Select value={typeFilter} onValueChange={setTypeFilter}>
-              <SelectTrigger className="w-[180px]">
-                <SelectValue placeholder="Danger Type" />
+              <SelectTrigger className="w-full sm:w-[160px]">
+                <SelectValue placeholder="Type" />
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="all">All Types</SelectItem>
                 <SelectItem value="terminated">Terminated</SelectItem>
                 <SelectItem value="crosswalked">Auto-Enrolled</SelectItem>
-                <SelectItem value="service_area_reduction">Service Area Reduction</SelectItem>
+                <SelectItem value="service_area_reduction">Service Area</SelectItem>
                 <SelectItem value="discontinued">Discontinued</SelectItem>
                 <SelectItem value="premium_hike">Premium Hike</SelectItem>
                 <SelectItem value="county_exit">County Exit</SelectItem>
               </SelectContent>
             </Select>
             <Select value={priorityFilter} onValueChange={setPriorityFilter}>
-              <SelectTrigger className="w-[180px]">
+              <SelectTrigger className="w-full sm:w-[160px]">
                 <SelectValue placeholder="Priority" />
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="all">All Priorities</SelectItem>
-                <SelectItem value="1">URGENT (Terminated)</SelectItem>
-                <SelectItem value="2">HIGH (Crosswalked)</SelectItem>
+                <SelectItem value="1">URGENT</SelectItem>
+                <SelectItem value="2">HIGH</SelectItem>
                 <SelectItem value="3">MEDIUM</SelectItem>
                 <SelectItem value="4">LOW</SelectItem>
                 <SelectItem value="5">SKIP</SelectItem>
               </SelectContent>
             </Select>
             <Select value={statusFilter} onValueChange={setStatusFilter}>
-              <SelectTrigger className="w-[140px]">
+              <SelectTrigger className="w-full sm:w-[130px]">
                 <SelectValue placeholder="Status" />
               </SelectTrigger>
               <SelectContent>
@@ -634,95 +654,142 @@ export default function DangerListPage() {
               variant="outline"
               size="sm"
               onClick={() => setSortBy(sortBy === "priority" ? "severity" : "priority")}
+              className="col-span-2 sm:col-span-1"
             >
               <ArrowUpDown className="mr-2 h-4 w-4" />
-              Sort by {sortBy === "priority" ? "Severity" : "Priority"}
+              <span className="hidden sm:inline">Sort by </span>{sortBy === "priority" ? "Severity" : "Priority"}
             </Button>
           </div>
         </CardContent>
       </Card>
 
-      {/* Danger List Table */}
+      {/* Danger List - Cards on mobile, Table on desktop */}
       <Card>
-        <CardHeader>
-          <CardTitle>Flagged Clients ({filteredFlags.length})</CardTitle>
-          <CardDescription>
-            Click on a row to view details and suggested actions
+        <CardHeader className="pb-3">
+          <CardTitle className="text-base sm:text-lg">Flagged Clients ({filteredFlags.length})</CardTitle>
+          <CardDescription className="text-xs sm:text-sm">
+            Tap to view details and suggested actions
           </CardDescription>
         </CardHeader>
         <CardContent>
           {filteredFlags.length === 0 ? (
-            <div className="py-12 text-center">
-              <AlertTriangle className="mx-auto h-12 w-12 text-slate-300" />
-              <p className="mt-4 text-slate-600">No danger flags found</p>
-              <p className="text-sm text-slate-500">
+            <div className="py-8 sm:py-12 text-center">
+              <AlertTriangle className="mx-auto h-10 w-10 sm:h-12 sm:w-12 text-slate-300" />
+              <p className="mt-4 text-slate-600 text-sm sm:text-base">No danger flags found</p>
+              <p className="text-xs sm:text-sm text-slate-500">
                 {flags.length === 0
                   ? "Upload clients and run analysis to detect issues"
                   : "Try adjusting your filters"}
               </p>
             </div>
           ) : (
-            <Table>
-              <TableHeader>
-                <TableRow>
-                  <TableHead className="w-[100px]">Priority</TableHead>
-                  <TableHead>Client</TableHead>
-                  <TableHead>Status</TableHead>
-                  <TableHead>Follow-up</TableHead>
-                  <TableHead>Danger Type</TableHead>
-                  <TableHead>Plan</TableHead>
-                  <TableHead>Location</TableHead>
-                </TableRow>
-              </TableHeader>
-              <TableBody>
+            <>
+              {/* Mobile Card View */}
+              <div className="space-y-3 lg:hidden">
                 {filteredFlags.map((flag) => (
-                  <TableRow
+                  <div
                     key={flag.id}
                     onClick={() => openClientDrawer(flag)}
-                    className={`cursor-pointer transition-colors hover:bg-slate-100 ${
+                    className={`rounded-lg border p-3 cursor-pointer transition-colors ${
                       flag.priority === 1
-                        ? "bg-red-50 hover:bg-red-100"
+                        ? "bg-red-50 border-red-200 hover:bg-red-100"
                         : flag.priority === 2
-                        ? "bg-orange-50 hover:bg-orange-100"
-                        : ""
+                        ? "bg-orange-50 border-orange-200 hover:bg-orange-100"
+                        : "hover:bg-slate-50"
                     }`}
                   >
-                    <TableCell>{getPriorityBadge(flag.priority)}</TableCell>
-                    <TableCell>
-                      <div>
-                        <p className="font-medium">{flag.clientName}</p>
+                    <div className="flex items-start justify-between gap-2 mb-2">
+                      <div className="min-w-0 flex-1">
+                        <p className="font-medium text-sm truncate">{flag.clientName}</p>
                         {flag.clientPhone && (
-                          <p className="text-sm text-slate-500 flex items-center gap-1">
+                          <p className="text-xs text-slate-500 flex items-center gap-1">
                             <Phone className="h-3 w-3" />
                             {flag.clientPhone}
                           </p>
                         )}
                       </div>
-                    </TableCell>
-                    <TableCell>
+                      {getPriorityBadge(flag.priority)}
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-2 mb-2">
+                      {getDangerTypeBadge(flag.dangerType)}
                       <DangerStatusBadge status={flag.status || "open"} />
-                    </TableCell>
-                    <TableCell>
                       <FollowUpBadge date={flag.followUpDate || null} />
-                    </TableCell>
-                    <TableCell>{getDangerTypeBadge(flag.dangerType)}</TableCell>
-                    <TableCell>
-                      <div>
-                        <p className="font-medium capitalize">{flag.carrier}</p>
-                        <p className="text-sm text-slate-500 max-w-[150px] truncate">
-                          {flag.planName}
-                        </p>
-                      </div>
-                    </TableCell>
-                    <TableCell>
-                      <p className="text-sm">
-                        {flag.countyName}, {flag.state}
-                      </p>
-                    </TableCell>
-                  </TableRow>
+                    </div>
+
+                    <div className="flex items-center justify-between text-xs text-slate-500 pt-2 border-t">
+                      <span className="capitalize truncate flex-1">{flag.carrier} - {flag.planName}</span>
+                      <span className="flex-shrink-0 ml-2">{flag.countyName}, {flag.state}</span>
+                    </div>
+                  </div>
                 ))}
-              </TableBody>
-            </Table>
+              </div>
+
+              {/* Desktop Table View */}
+              <div className="hidden lg:block overflow-x-auto">
+                <Table>
+                  <TableHeader>
+                    <TableRow>
+                      <TableHead className="w-[100px]">Priority</TableHead>
+                      <TableHead>Client</TableHead>
+                      <TableHead>Status</TableHead>
+                      <TableHead>Follow-up</TableHead>
+                      <TableHead>Danger Type</TableHead>
+                      <TableHead>Plan</TableHead>
+                      <TableHead>Location</TableHead>
+                    </TableRow>
+                  </TableHeader>
+                  <TableBody>
+                    {filteredFlags.map((flag) => (
+                      <TableRow
+                        key={flag.id}
+                        onClick={() => openClientDrawer(flag)}
+                        className={`cursor-pointer transition-colors hover:bg-slate-100 ${
+                          flag.priority === 1
+                            ? "bg-red-50 hover:bg-red-100"
+                            : flag.priority === 2
+                            ? "bg-orange-50 hover:bg-orange-100"
+                            : ""
+                        }`}
+                      >
+                        <TableCell>{getPriorityBadge(flag.priority)}</TableCell>
+                        <TableCell>
+                          <div>
+                            <p className="font-medium">{flag.clientName}</p>
+                            {flag.clientPhone && (
+                              <p className="text-sm text-slate-500 flex items-center gap-1">
+                                <Phone className="h-3 w-3" />
+                                {flag.clientPhone}
+                              </p>
+                            )}
+                          </div>
+                        </TableCell>
+                        <TableCell>
+                          <DangerStatusBadge status={flag.status || "open"} />
+                        </TableCell>
+                        <TableCell>
+                          <FollowUpBadge date={flag.followUpDate || null} />
+                        </TableCell>
+                        <TableCell>{getDangerTypeBadge(flag.dangerType)}</TableCell>
+                        <TableCell>
+                          <div>
+                            <p className="font-medium capitalize">{flag.carrier}</p>
+                            <p className="text-sm text-slate-500 max-w-[150px] truncate">
+                              {flag.planName}
+                            </p>
+                          </div>
+                        </TableCell>
+                        <TableCell>
+                          <p className="text-sm">
+                            {flag.countyName}, {flag.state}
+                          </p>
+                        </TableCell>
+                      </TableRow>
+                    ))}
+                  </TableBody>
+                </Table>
+              </div>
+            </>
           )}
         </CardContent>
       </Card>
@@ -1029,10 +1096,49 @@ export default function DangerListPage() {
 
                 {/* Recommended Replacement Plans */}
                 <div>
-                  <h3 className="text-sm font-semibold text-slate-500 uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <Sparkles className="h-4 w-4 text-purple-500" />
-                    Recommended Replacement Plans
-                  </h3>
+                  <div className="flex items-center justify-between mb-3">
+                    <h3 className="text-sm font-semibold text-slate-500 uppercase tracking-wide flex items-center gap-2">
+                      <Sparkles className="h-4 w-4 text-purple-500" />
+                      Recommended Replacement Plans
+                    </h3>
+                    {/* Get Recommendations button - shows when recommendations exist but no AI summary */}
+                    {recommendations?.recommendations && recommendations.recommendations.length > 0 && !recommendations.aiSummary && recommendations.aiEnabled && (
+                      <Button
+                        size="sm"
+                        variant="outline"
+                        onClick={() => fetchRecommendations(selectedFlag.clientId, true)}
+                        disabled={loadingRecommendations}
+                        className="text-purple-600 border-purple-200 hover:bg-purple-50"
+                      >
+                        {loadingRecommendations ? (
+                          <>
+                            <Loader2 className="mr-2 h-3 w-3 animate-spin" />
+                            Enhancing...
+                          </>
+                        ) : (
+                          <>
+                            <Lightbulb className="mr-2 h-3 w-3" />
+                            Get Recommendations
+                          </>
+                        )}
+                      </Button>
+                    )}
+                  </div>
+
+                  {/* AI Summary - shows after clicking Get Recommendations */}
+                  {recommendations?.aiSummary && (
+                    <div className="bg-gradient-to-r from-purple-50 to-blue-50 border border-purple-200 rounded-lg p-4 mb-4">
+                      <div className="flex items-start gap-3">
+                        <div className="bg-purple-100 rounded-full p-1.5">
+                          <Sparkles className="h-4 w-4 text-purple-600" />
+                        </div>
+                        <div>
+                          <p className="text-sm font-medium text-purple-900 mb-1">AI Recommendation Summary</p>
+                          <p className="text-sm text-slate-700 leading-relaxed">{recommendations.aiSummary}</p>
+                        </div>
+                      </div>
+                    </div>
+                  )}
 
                   {loadingRecommendations ? (
                     <div className="flex items-center justify-center py-8">

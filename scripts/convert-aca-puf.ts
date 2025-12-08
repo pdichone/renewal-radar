@@ -15,6 +15,7 @@
 import { parse } from "csv-parse/sync";
 import { promises as fs } from "fs";
 import path from "path";
+import { updateMetadataTimestamp, addACAState } from "./utils/update-metadata";
 
 // Types
 interface ParsedPlan {
@@ -364,6 +365,11 @@ async function convert(options: {
   console.log(`  Plans with premium: ${withPremium.length}/${plans.length}`);
   console.log(`  Carriers: ${Array.from(carriers).join(", ")}`);
   console.log(`  Metal levels: ${new Set(plans.map((p) => p.metalLevel)).size}`);
+
+  // Update metadata.json with new timestamp and state info
+  await addACAState(options.state, options.year);
+  await updateMetadataTimestamp();
+  console.log("Data version updated - clients will need re-analysis.");
 }
 
 // Parse command line arguments

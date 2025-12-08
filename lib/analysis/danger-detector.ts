@@ -11,6 +11,7 @@ import {
   lookupCrosswalkByName,
   type MACrosswalkEntry,
 } from "@/lib/data/ma-crosswalk";
+import { getCurrentDataVersion, getStaleClientIds } from "@/lib/data/version";
 
 interface DangerResult {
   type: DangerType;
@@ -448,37 +449,287 @@ export async function analyzeClient(client: Client): Promise<DangerResult[]> {
   return dangers;
 }
 
-// Analyze all clients and create danger flags
-export async function analyzeAllClients(): Promise<{
+// Fast analysis for newly uploaded clients (NO AI - rule-based only)
+// Used during upload for quick feedback
+export async function analyzeNewClients(clientIds: string[]): Promise<{
   analyzed: number;
   flagsCreated: number;
 }> {
+  if (clientIds.length === 0) {
+    return { analyzed: 0, flagsCreated: 0 };
+  }
+
   const supabase = getDb();
 
-  // Get all clients
+  // Get only the specified clients
+  const { data: clients, error } = await supabase
+    .from(TABLES.CLIENTS)
+    .select("*")
+    .in("id", clientIds);
+
+  if (error) throw error;
+  if (!clients || clients.length === 0) {
+    return { analyzed: 0, flagsCreated: 0 };
+  }
+
+  // Process clients in parallel batches (fast, no AI)
+  const BATCH_SIZE = 20;
+  const allFlags: NewDangerFlag[] = [];
+
+  for (let i = 0; i < clients.length; i += BATCH_SIZE) {
+    const batch = clients.slice(i, i + BATCH_SIZE);
+
+    // Analyze batch in parallel - using fast rule-based only
+    const batchResults = await Promise.all(
+      batch.map(async (client) => ({
+        clientId: client.id,
+        planId: client.plan_id || null,
+        dangers: await analyzeClientFast(client as Client), // Fast version, no AI
+      }))
+    );
+
+    // Collect flags
+    for (const { clientId, planId, dangers } of batchResults) {
+      for (const danger of dangers) {
+        allFlags.push({
+          client_id: clientId,
+          plan_id: planId,
+          danger_type: danger.type,
+          severity: danger.severity,
+          priority: danger.priority,
+          description: danger.description,
+          previous_value: danger.previousValue || null,
+          new_value: danger.newValue || null,
+          percent_change: danger.percentChange || null,
+          crosswalked_to: danger.crosswalkedTo || null,
+          is_resolved: false,
+          resolved_at: null,
+          status: "open",
+          follow_up_date: null,
+          resolution_notes: null,
+        });
+      }
+    }
+  }
+
+  // Bulk insert all flags
+  let flagsCreated = 0;
+  if (allFlags.length > 0) {
+    const INSERT_BATCH_SIZE = 100;
+    for (let i = 0; i < allFlags.length; i += INSERT_BATCH_SIZE) {
+      const batch = allFlags.slice(i, i + INSERT_BATCH_SIZE);
+      const { error: insertError, data } = await supabase
+        .from(TABLES.DANGER_FLAGS)
+        .insert(batch)
+        .select("id");
+
+      if (!insertError && data) {
+        flagsCreated += data.length;
+      }
+    }
+  }
+
+  // Update clients with current CMS data version
+  const currentVersion = await getCurrentDataVersion();
+  await supabase
+    .from(TABLES.CLIENTS)
+    .update({
+      analyzed_with_data_version: currentVersion,
+    })
+    .in("id", clientIds);
+
+  return {
+    analyzed: clients.length,
+    flagsCreated,
+  };
+}
+
+// Fast client analysis - rule-based only, NO AI calls
+// Used during upload for quick feedback
+async function analyzeClientFast(client: Client): Promise<DangerResult[]> {
+  const dangers: DangerResult[] = [];
+  const planYear = getCurrentPlanYear();
+  const clientState = client.state || "WA";
+
+  // Check crosswalk data first for Medicare clients
+  const isMedicare = client.plan_category === "Medicare" ||
+    client.plan_name?.toLowerCase().includes("medicare") ||
+    client.plan_name?.toLowerCase().includes("advantage");
+
+  if (isMedicare) {
+    const crosswalkEntry = await checkMACrosswalk(client.plan_name, client.carrier);
+    if (crosswalkEntry) {
+      const crosswalkDanger = createCrosswalkDanger(crosswalkEntry);
+      if (crosswalkDanger) {
+        dangers.push(crosswalkDanger);
+        if (crosswalkEntry.status === "terminated") {
+          return dangers; // Client needs new plan, no need to check further
+        }
+      }
+    }
+  }
+
+  // Rule-based plan matching (no AI)
+  const plan = await findMatchingPlanFromJSON(
+    client.plan_name,
+    client.carrier,
+    clientState,
+    client.plan_id
+  );
+
+  if (!plan) {
+    // Plan not found - likely discontinued
+    dangers.push({
+      type: "discontinued",
+      severity: 2,
+      priority: 3,
+      description: `Plan "${client.plan_name}" from ${client.carrier} not found in ${planYear} CMS data. May be discontinued or renamed.`,
+    });
+    return dangers;
+  }
+
+  // Check plan status
+  if (plan.status === "discontinued") {
+    dangers.push({
+      type: "discontinued",
+      severity: 3,
+      priority: 2,
+      description: `${plan.planName} is no longer offered in ${planYear}. Client needs to select a new plan.`,
+    });
+  }
+
+  if (plan.status === "sanctioned") {
+    dangers.push({
+      type: "discontinued",
+      severity: 3,
+      priority: 2,
+      description: `${plan.planName} is under CMS sanction. New enrollment may be restricted.`,
+    });
+  }
+
+  // Check premium hike
+  const premiumChange = plan.premiumChangePercent || 0;
+  if (premiumChange > DANGER_THRESHOLDS.PREMIUM_HIKE_PERCENT) {
+    let severity: Severity = 1;
+    let priority: Priority = 4;
+    if (premiumChange > DANGER_THRESHOLDS.PREMIUM_HIKE_SEVERE) {
+      severity = 3;
+      priority = 3;
+    } else if (premiumChange > DANGER_THRESHOLDS.PREMIUM_HIKE_MODERATE) {
+      severity = 2;
+      priority = 3;
+    }
+
+    dangers.push({
+      type: "premium_hike",
+      severity,
+      priority,
+      description: `Premium increased by ${premiumChange.toFixed(1)}% from ${planYear - 1} to ${planYear}.`,
+      previousValue: plan.previousYearPremium?.toString() || undefined,
+      newValue: plan.premium?.toString() || undefined,
+      percentChange: premiumChange,
+    });
+  }
+
+  return dangers;
+}
+
+// Analyze all clients and create danger flags
+// Optimized with parallel processing and batch operations
+// This version includes AI when enabled (use for "Re-analyze All" button)
+// Options:
+// - forceReanalyze: If true, re-analyze ALL clients regardless of version
+// By default, only analyzes "stale" clients (version mismatch or never analyzed)
+export async function analyzeAllClients(options?: {
+  forceReanalyze?: boolean;
+}): Promise<{
+  analyzed: number;
+  flagsCreated: number;
+  skipped: number;
+  dataVersion: string;
+}> {
+  const supabase = getDb();
+  const { forceReanalyze = false } = options || {};
+
+  // Get current CMS data version
+  const currentVersion = await getCurrentDataVersion();
+
+  // Get clients to analyze
+  let clientIds: string[];
+
+  if (forceReanalyze) {
+    // Get ALL client IDs
+    const { data } = await supabase.from(TABLES.CLIENTS).select("id");
+    clientIds = data?.map((c) => c.id) || [];
+  } else {
+    // Get only stale client IDs (version mismatch or never analyzed)
+    clientIds = await getStaleClientIds();
+  }
+
+  // Get full client data for clients we need to analyze
   const { data: allClients, error } = await supabase
     .from(TABLES.CLIENTS)
-    .select("*");
+    .select("*")
+    .in("id", clientIds);
 
   if (error) throw error;
 
-  let flagsCreated = 0;
+  if (!allClients || allClients.length === 0) {
+    // Get total count to calculate skipped
+    const { count: totalCount } = await supabase
+      .from(TABLES.CLIENTS)
+      .select("*", { count: "exact", head: true });
 
-  for (const client of allClients || []) {
-    // Delete existing flags for this client
-    await supabase
-      .from(TABLES.DANGER_FLAGS)
-      .delete()
-      .eq("client_id", client.id);
+    return {
+      analyzed: 0,
+      flagsCreated: 0,
+      skipped: totalCount || 0,
+      dataVersion: currentVersion,
+    };
+  }
 
-    // Analyze for new dangers
-    const dangers = await analyzeClient(client as Client);
+  // Calculate skipped count
+  const { count: totalCount } = await supabase
+    .from(TABLES.CLIENTS)
+    .select("*", { count: "exact", head: true });
 
-    // Create new flags
+  const skippedCount = (totalCount || 0) - allClients.length;
+
+  // Bulk delete all existing flags for clients we're analyzing
+  const analyzeClientIds = allClients.map((c) => c.id);
+  await supabase
+    .from(TABLES.DANGER_FLAGS)
+    .delete()
+    .in("client_id", analyzeClientIds);
+
+  // Process clients in parallel batches (rule-based only for speed)
+  // AI recommendations are fetched on-demand per client
+  const BATCH_SIZE = 20; // Process 20 clients concurrently (fast without AI)
+  const allResults: { clientId: string; planId: string | null; dangers: DangerResult[] }[] = [];
+
+  for (let i = 0; i < allClients.length; i += BATCH_SIZE) {
+    const batch = allClients.slice(i, i + BATCH_SIZE);
+
+    // Analyze batch in parallel - using fast rule-based analysis
+    const batchResults = await Promise.all(
+      batch.map(async (client) => ({
+        clientId: client.id,
+        planId: client.plan_id || null,
+        dangers: await analyzeClientFast(client as Client),
+      }))
+    );
+
+    allResults.push(...batchResults);
+  }
+
+  // Collect all flags for bulk insert
+  const allFlags: NewDangerFlag[] = [];
+
+  for (const { clientId, planId, dangers } of allResults) {
     for (const danger of dangers) {
-      const flagData: NewDangerFlag = {
-        client_id: client.id,
-        plan_id: client.plan_id || null,
+      allFlags.push({
+        client_id: clientId,
+        plan_id: planId,
         danger_type: danger.type,
         severity: danger.severity,
         priority: danger.priority,
@@ -493,21 +744,41 @@ export async function analyzeAllClients(): Promise<{
         status: "open",
         follow_up_date: null,
         resolution_notes: null,
-      };
+      });
+    }
+  }
 
-      const { error: insertError } = await supabase
+  // Bulk insert all flags at once
+  let flagsCreated = 0;
+  if (allFlags.length > 0) {
+    // Supabase has a limit on batch size, so insert in chunks
+    const INSERT_BATCH_SIZE = 100;
+    for (let i = 0; i < allFlags.length; i += INSERT_BATCH_SIZE) {
+      const batch = allFlags.slice(i, i + INSERT_BATCH_SIZE);
+      const { error: insertError, data } = await supabase
         .from(TABLES.DANGER_FLAGS)
-        .insert(flagData);
+        .insert(batch)
+        .select("id");
 
-      if (!insertError) {
-        flagsCreated++;
+      if (!insertError && data) {
+        flagsCreated += data.length;
       }
     }
   }
 
+  // Update clients with current CMS data version
+  await supabase
+    .from(TABLES.CLIENTS)
+    .update({
+      analyzed_with_data_version: currentVersion,
+    })
+    .in("id", analyzeClientIds);
+
   return {
-    analyzed: allClients?.length || 0,
+    analyzed: allClients.length,
     flagsCreated,
+    skipped: skippedCount,
+    dataVersion: currentVersion,
   };
 }
 

@@ -95,6 +95,9 @@ export const clients = pgTable("rr_clients", {
   importBatchId: uuid("import_batch_id"),
   importedAt: timestamp("imported_at"),
 
+  // Analysis tracking (version-based)
+  analyzedWithDataVersion: varchar("analyzed_with_data_version", { length: 50 }), // CMS data version when analyzed
+
   // Timestamps
   createdAt: timestamp("created_at").defaultNow(),
   updatedAt: timestamp("updated_at").defaultNow(),

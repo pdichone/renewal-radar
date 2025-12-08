@@ -8,12 +8,14 @@ import {
   calculateDaysUntilAepEnd,
 } from "@/lib/analysis/plan-recommender";
 import { lookupCrosswalkByName } from "@/lib/data/ma-crosswalk";
+import { generateRecommendationSummary, isAIEnabled } from "@/lib/ai/claude";
 import type { Client } from "@/lib/supabase/client";
 import type { CurrentPlanInfo, CrosswalkInfo, CrosswalkDestinationPlan } from "@/types/recommendations";
 
 export async function GET(request: NextRequest) {
   const searchParams = request.nextUrl.searchParams;
   const clientId = searchParams.get("clientId");
+  const enhance = searchParams.get("enhance") === "true"; // AI enhancement flag
 
   if (!clientId) {
     return NextResponse.json(
@@ -157,7 +159,45 @@ export async function GET(request: NextRequest) {
       recommendations.crosswalkInfo = crosswalkInfo;
     }
 
-    return NextResponse.json(recommendations);
+    // Generate AI summary if requested and AI is available
+    if (enhance && isAIEnabled() && recommendations.recommendations.length > 0) {
+      try {
+        const aiSummary = await generateRecommendationSummary(
+          {
+            name: client.name || "Client",
+            planName: client.plan_name || "Unknown Plan",
+            carrier: client.carrier || "Unknown Carrier",
+            state: client.state || "WA",
+            countyName: client.county_name,
+          },
+          dangerFlag?.danger_type || crosswalkInfo?.status || "unknown",
+          recommendations.recommendations.map((r) => ({
+            planName: r.planName,
+            carrier: r.carrier,
+            premium: r.premium,
+          })),
+          crosswalkInfo?.destinationPlan
+            ? {
+                name: crosswalkInfo.destinationPlan.name,
+                carrier: crosswalkInfo.destinationPlan.carrier,
+                premium: crosswalkInfo.destinationPlan.premium ?? 0,
+              }
+            : null
+        );
+
+        if (aiSummary) {
+          recommendations.aiSummary = aiSummary;
+        }
+      } catch (error) {
+        console.error("AI summary generation failed:", error);
+        // Continue without AI summary
+      }
+    }
+
+    return NextResponse.json({
+      ...recommendations,
+      aiEnabled: isAIEnabled(),
+    });
   } catch (error) {
     console.error("Error fetching recommendations:", error);
     return NextResponse.json(

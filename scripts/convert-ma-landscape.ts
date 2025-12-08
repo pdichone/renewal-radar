@@ -13,6 +13,7 @@
 import { parse } from "csv-parse/sync";
 import { promises as fs } from "fs";
 import path from "path";
+import { updateMetadataTimestamp, addMAState } from "./utils/update-metadata";
 
 // Output plan type
 interface MAPlan {
@@ -256,6 +257,13 @@ async function convert(options: {
   const statsPath = path.join(options.outputDir, "stats.json");
   await fs.writeFile(statsPath, JSON.stringify(stats, null, 2));
   console.log(`\nStats written to: ${statsPath}`);
+
+  // Update metadata.json with new timestamp and state info
+  for (const state of options.states) {
+    await addMAState(state, options.year);
+  }
+  await updateMetadataTimestamp();
+  console.log("Data version updated - clients will need re-analysis.");
 }
 
 // Parse command line arguments

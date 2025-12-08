@@ -146,109 +146,109 @@ export default function OpportunitiesPage() {
 
   if (loading) {
     return (
-      <div className="flex h-full items-center justify-center">
+      <div className="flex h-full items-center justify-center min-h-[50vh]">
         <RefreshCw className="h-8 w-8 animate-spin text-slate-400" />
       </div>
     );
   }
 
   return (
-    <div className="space-y-6">
-      {/* Header */}
-      <div className="flex items-center justify-between">
+    <div className="space-y-4 sm:space-y-6">
+      {/* Header - stacks on mobile */}
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <h1 className="text-3xl font-bold text-slate-900 flex items-center gap-2">
-            <Target className="h-8 w-8 text-purple-600" />
+          <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 flex items-center gap-2">
+            <Target className="h-6 w-6 sm:h-8 sm:w-8 text-purple-600" />
             Market Opportunities
           </h1>
-          <p className="text-slate-600">
-            Find new business when carriers exit counties or terminate plans
+          <p className="text-sm sm:text-base text-slate-600">
+            Find new business when carriers exit counties
           </p>
         </div>
-        <Button variant="outline" onClick={fetchData}>
+        <Button variant="outline" size="sm" onClick={fetchData} className="w-full sm:w-auto">
           <RefreshCw className="mr-2 h-4 w-4" />
           Refresh
         </Button>
       </div>
 
-      {/* Summary Cards */}
-      <div className="grid gap-4 md:grid-cols-5">
-        <Card className="border-red-200 bg-red-50">
-          <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-medium text-red-700">
+      {/* Summary Cards - scrollable on mobile */}
+      <div className="grid gap-3 sm:gap-4 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5">
+        <Card className="border-red-200 bg-red-50 col-span-2 sm:col-span-1">
+          <CardHeader className="pb-1 sm:pb-2 p-3 sm:p-6">
+            <CardTitle className="text-xs sm:text-sm font-medium text-red-700">
               Orphaned Members
             </CardTitle>
           </CardHeader>
-          <CardContent>
-            <p className="text-3xl font-bold text-red-700">
+          <CardContent className="p-3 sm:p-6 pt-0">
+            <p className="text-2xl sm:text-3xl font-bold text-red-700">
               {summary?.totalOrphanedMembers?.toLocaleString() || "—"}
             </p>
-            <p className="text-xs text-red-600">People needing new plans</p>
+            <p className="text-xs text-red-600 hidden sm:block">People needing new plans</p>
           </CardContent>
         </Card>
 
         <Card>
-          <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-medium text-slate-600">
-              Total Opportunities
+          <CardHeader className="pb-1 sm:pb-2 p-3 sm:p-6">
+            <CardTitle className="text-xs sm:text-sm font-medium text-slate-600">
+              <span className="hidden sm:inline">Total </span>Opportunities
             </CardTitle>
           </CardHeader>
-          <CardContent>
-            <p className="text-3xl font-bold text-purple-600">
+          <CardContent className="p-3 sm:p-6 pt-0">
+            <p className="text-2xl sm:text-3xl font-bold text-purple-600">
               {summary?.totalOpportunities || 0}
             </p>
-            <p className="text-xs text-slate-500">Counties with plan changes</p>
+            <p className="text-xs text-slate-500 hidden sm:block">Counties with plan changes</p>
           </CardContent>
         </Card>
 
         <Card>
-          <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-medium text-slate-600">
-              Terminated Plans
+          <CardHeader className="pb-1 sm:pb-2 p-3 sm:p-6">
+            <CardTitle className="text-xs sm:text-sm font-medium text-slate-600">
+              <span className="hidden sm:inline">Terminated </span>Plans
             </CardTitle>
           </CardHeader>
-          <CardContent>
-            <p className="text-3xl font-bold text-red-600">
+          <CardContent className="p-3 sm:p-6 pt-0">
+            <p className="text-2xl sm:text-3xl font-bold text-red-600">
               {summary?.totalTerminatedPlans || 0}
             </p>
-            <p className="text-xs text-slate-500">Plans being discontinued</p>
+            <p className="text-xs text-slate-500 hidden sm:block">Plans being discontinued</p>
           </CardContent>
         </Card>
 
-        <Card>
-          <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-medium text-slate-600">
+        <Card className="hidden sm:block">
+          <CardHeader className="pb-1 sm:pb-2 p-3 sm:p-6">
+            <CardTitle className="text-xs sm:text-sm font-medium text-slate-600">
               Affected Carriers
             </CardTitle>
           </CardHeader>
-          <CardContent>
-            <p className="text-3xl font-bold text-orange-600">
+          <CardContent className="p-3 sm:p-6 pt-0">
+            <p className="text-2xl sm:text-3xl font-bold text-orange-600">
               {summary?.totalAffectedCarriers || 0}
             </p>
-            <p className="text-xs text-slate-500">Carriers exiting markets</p>
+            <p className="text-xs text-slate-500 hidden sm:block">Carriers exiting markets</p>
           </CardContent>
         </Card>
 
-        <Card className="border-purple-200 bg-purple-50">
-          <CardHeader className="pb-2">
-            <CardTitle className="text-sm font-medium text-purple-700">
+        <Card className="border-purple-200 bg-purple-50 hidden lg:block">
+          <CardHeader className="pb-1 sm:pb-2 p-3 sm:p-6">
+            <CardTitle className="text-xs sm:text-sm font-medium text-purple-700">
               Hot Opportunities
             </CardTitle>
           </CardHeader>
-          <CardContent>
-            <p className="text-3xl font-bold text-purple-700">
+          <CardContent className="p-3 sm:p-6 pt-0">
+            <p className="text-2xl sm:text-3xl font-bold text-purple-700">
               {opportunities.filter((o) => o.opportunityScore >= 70).length}
             </p>
-            <p className="text-xs text-purple-600">Score 70+</p>
+            <p className="text-xs text-purple-600 hidden sm:block">Score 70+</p>
           </CardContent>
         </Card>
       </div>
 
-      {/* Filters */}
+      {/* Filters - responsive grid */}
       <Card>
-        <CardContent className="pt-6">
-          <div className="flex flex-wrap gap-4">
-            <div className="flex-1 min-w-[200px]">
+        <CardContent className="pt-4 sm:pt-6">
+          <div className="grid gap-3 grid-cols-2 sm:flex sm:flex-wrap sm:gap-4">
+            <div className="col-span-2 sm:flex-1 sm:min-w-[200px]">
               <div className="relative">
                 <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
                 <Input
@@ -260,7 +260,7 @@ export default function OpportunitiesPage() {
               </div>
             </div>
             <Select value={stateFilter} onValueChange={setStateFilter}>
-              <SelectTrigger className="w-[150px]">
+              <SelectTrigger className="w-full sm:w-[130px]">
                 <SelectValue placeholder="State" />
               </SelectTrigger>
               <SelectContent>
@@ -271,11 +271,11 @@ export default function OpportunitiesPage() {
               </SelectContent>
             </Select>
             <Select value={sortBy} onValueChange={(v) => setSortBy(v as "score" | "plans")}>
-              <SelectTrigger className="w-[180px]">
+              <SelectTrigger className="w-full sm:w-[160px]">
                 <SelectValue placeholder="Sort by" />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="score">Opportunity Score</SelectItem>
+                <SelectItem value="score">Score</SelectItem>
                 <SelectItem value="plans">Terminated Plans</SelectItem>
               </SelectContent>
             </Select>
@@ -284,13 +284,13 @@ export default function OpportunitiesPage() {
       </Card>
 
       {/* Opportunities List */}
-      <div className="grid gap-4">
+      <div className="grid gap-3 sm:gap-4">
         {filteredOpportunities.length === 0 ? (
           <Card>
-            <CardContent className="py-12 text-center">
-              <Target className="mx-auto h-12 w-12 text-slate-300" />
-              <p className="mt-4 text-slate-600">No opportunities found</p>
-              <p className="text-sm text-slate-500">
+            <CardContent className="py-8 sm:py-12 text-center">
+              <Target className="mx-auto h-10 w-10 sm:h-12 sm:w-12 text-slate-300" />
+              <p className="mt-4 text-sm sm:text-base text-slate-600">No opportunities found</p>
+              <p className="text-xs sm:text-sm text-slate-500">
                 Try adjusting your filters or check back later
               </p>
             </CardContent>
@@ -308,48 +308,50 @@ export default function OpportunitiesPage() {
               }`}
               onClick={() => openOpportunityDrawer(opp)}
             >
-              <CardContent className="pt-6">
-                <div className="flex items-start justify-between">
-                  <div className="flex-1">
-                    <div className="flex items-center gap-3 mb-2">
-                      <h3 className="text-lg font-semibold text-slate-900">
+              <CardContent className="p-4 sm:pt-6">
+                <div className="flex items-start justify-between gap-2">
+                  <div className="flex-1 min-w-0">
+                    {/* Header - mobile optimized */}
+                    <div className="flex flex-wrap items-center gap-2 mb-3">
+                      <h3 className="text-base sm:text-lg font-semibold text-slate-900">
                         {opp.county}, {opp.state}
                       </h3>
                       {getOpportunityBadge(opp.opportunityScore)}
-                      <span className="text-sm text-slate-500">
+                      <span className="text-xs sm:text-sm text-slate-500">
                         Score: {opp.opportunityScore}
                       </span>
                     </div>
 
-                    <div className="grid grid-cols-2 md:grid-cols-5 gap-4 mt-4">
+                    {/* Stats grid - responsive */}
+                    <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 sm:gap-4">
                       <div className="bg-red-50 rounded-lg p-2 border border-red-200">
-                        <p className="text-xs text-red-600">Orphaned Members</p>
-                        <p className="font-bold text-red-700 text-lg">
+                        <p className="text-xs text-red-600">Orphaned</p>
+                        <p className="font-bold text-red-700 text-sm sm:text-lg">
                           {opp.estimatedOrphanedMembers?.toLocaleString() || "—"}
                         </p>
                       </div>
-                      <div>
-                        <p className="text-sm text-slate-500">Exiting Carriers</p>
-                        <p className="font-medium">
+                      <div className="p-2">
+                        <p className="text-xs text-slate-500">Exiting</p>
+                        <p className="font-medium text-sm truncate">
                           {opp.exitingCarriers.map((c) => c.carrier).slice(0, 2).join(", ")}
                           {opp.exitingCarriers.length > 2 && ` +${opp.exitingCarriers.length - 2}`}
                         </p>
                       </div>
-                      <div>
-                        <p className="text-sm text-slate-500">Terminated Plans</p>
-                        <p className="font-medium text-red-600">
-                          {opp.totalTerminatedPlans}
+                      <div className="p-2">
+                        <p className="text-xs text-slate-500">Terminated</p>
+                        <p className="font-medium text-sm text-red-600">
+                          {opp.totalTerminatedPlans} plans
                         </p>
                       </div>
-                      <div>
-                        <p className="text-sm text-slate-500">Alternative Plans</p>
-                        <p className="font-medium text-green-600">
-                          {opp.totalAlternativePlans}
+                      <div className="p-2 hidden sm:block">
+                        <p className="text-xs text-slate-500">Alternatives</p>
+                        <p className="font-medium text-sm text-green-600">
+                          {opp.totalAlternativePlans} plans
                         </p>
                       </div>
-                      <div>
-                        <p className="text-sm text-slate-500">Potential Savings</p>
-                        <p className="font-medium">
+                      <div className="p-2 hidden lg:block">
+                        <p className="text-xs text-slate-500">Savings</p>
+                        <p className="font-medium text-sm">
                           {opp.premiumSavingsOpportunity
                             ? `$${Math.abs(opp.premiumSavingsOpportunity).toFixed(0)}/mo`
                             : "N/A"}
@@ -357,7 +359,7 @@ export default function OpportunitiesPage() {
                       </div>
                     </div>
                   </div>
-                  <ArrowRight className="h-5 w-5 text-slate-400" />
+                  <ArrowRight className="h-5 w-5 text-slate-400 flex-shrink-0" />
                 </div>
               </CardContent>
             </Card>

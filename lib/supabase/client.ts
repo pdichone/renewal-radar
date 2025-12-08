@@ -95,6 +95,8 @@ export interface Client {
   // CRM fields
   commission_amount: number | null; // Editable by broker (null = use calculated default)
   is_new_enrollment: boolean;
+  // Analysis tracking (version-based)
+  analyzed_with_data_version: string | null; // CMS data version when analyzed (from metadata.json lastUpdated)
 }
 
 export interface DangerFlag {
